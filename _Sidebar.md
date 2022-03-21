@@ -6,4 +6,4 @@
 #### Commands / Perms / Flags
 - [[Commands & Permissions | Commands]]
 #### Customization
-- [[Configuration >>todo]]
+- [[Custom Scoreboard]]
