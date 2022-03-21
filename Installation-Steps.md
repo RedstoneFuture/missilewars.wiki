@@ -7,3 +7,5 @@ Installing MissileWars is a very simple three-step process:
 3. Restart your server.
 
 > **Note:** Make sure that the dependency **[`WorldEdit`](https://dev.bukkit.org/projects/worldedit)** or **[`Fast Async WorldEdit`](https://www.spigotmc.org/resources/13932/)** is installed too.
+
+> **Note:** If ingame money payment is needed, you also have to make sure, that **[`Vault`](https://www.spigotmc.org/resources/34315)** is installed.
