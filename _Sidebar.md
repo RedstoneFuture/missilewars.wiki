@@ -7,3 +7,5 @@
 - [[Commands & Permissions | Commands]]
 #### Customization
 - [[Configuration >>todo]]
+#### Extras
+- [[One More Area Map]]
