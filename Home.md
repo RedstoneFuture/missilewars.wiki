@@ -17,7 +17,7 @@ MissileWars supports **CraftBukkit, Spigot, and PaperMC servers** and works basi
 
 - **[`Project Discord`](https://discord.gg/WYz7Qck)** (for news and support)
 
-# Dependenciea
+# Dependencies
 
 - **[`WorldEdit`](https://dev.bukkit.org/projects/worldedit)** or **[`Fast Async WorldEdit`](https://www.spigotmc.org/resources/13932/)**
 
