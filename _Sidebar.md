@@ -2,8 +2,8 @@
 #### Installation
 - [[Installation Steps]]
 #### Features / Tutorials
-- [[Getting Started]]
+- [[Getting Started >>todo]]
 #### Commands / Perms / Flags
 - [[Commands & Permissions | Commands]]
 #### Customization
-- [[Configuration]]
+- [[Configuration >>todo]]
