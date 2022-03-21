@@ -21,4 +21,4 @@ MissileWars supports **CraftBukkit, Spigot, and PaperMC servers** and works basi
 
 - **[`WorldEdit`](https://dev.bukkit.org/projects/worldedit)** or **[`Fast Async WorldEdit`](https://www.spigotmc.org/resources/13932/)**
 
-- **[`Vault`](https://www.spigotmc.org/resources/34315)** (if ingame money payment is needed, otherwise it does not have to be installed)
+- **[`Vault`](https://www.spigotmc.org/resources/34315)** (if ingame money payment is needed)
