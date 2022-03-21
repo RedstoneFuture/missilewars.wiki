@@ -66,7 +66,7 @@
 
 **Command:** `/mw setup`
 
-**Permission:** `mw.XX`
+**Permission:** `mw.setup`
 
 **Desc:** Setup an arena.
 
@@ -74,38 +74,38 @@
 
 **Command:** `/mw reload`
 
-**Permission:** `mw.XX`
+**Permission:** `mw.reload`
 
 **Desc:** Reloads configurations.
 
 # States
 
-**Command:** `/mw stats`
+**Basic Command:** `/mw stats`
 
-**Permission:** `mw.XX`
+**Basic Permission:** `mw.stats`
 
 **Desc:** Shows stats.
 
-# States (Recommendations)
+## States (Recommendations)
 
 **Command:** `/mw stats recommendations`
 
-**Permission:** `mw.XX`
+**Permission:** `mw.stats.recommendations`
 
 **Desc:** Shows recommendations.
 
-# States (Players)
+## States (Players)
 
 **Command:** `/mw stats players`
 
-**Permission:** `mw.XX`
+**Permission:** `mw.stats.players`
 
 **Desc:** Shows player list.
 
-# Game-History
+## Game-History
 
 **Command:** `/mw stats list`
 
-**Permission:** `mw.XX`
+**Permission:** `mw.stats.list`
 
 **Desc:** Lists history of games.
