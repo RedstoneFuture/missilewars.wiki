@@ -2,9 +2,9 @@ With the first installation all files are generated and with the second restart 
 
 # 1. Lobby Check
 
-The arena files with the configuration and the template world located in the (`/MissileWars/arenas`) folder. These files are all fine.
+The arena files with the configuration and the template world located in `/MissileWars/arenas/`. These files are all fine.
 
-The lobby configuration located in the (`/MissileWars/lobbies`) folder. In the default lobby (`lobby0.yml`) you only have to check at the beginning if the `world` setting is pointing to a world it also exists on your server, because the lobby - unlike the arena - is not created temporarily by the plugin.
+The lobby configuration located in `/MissileWars/lobbies/`. In the default lobby (`lobby0.yml`) you only have to check at the beginning if the `world` setting is pointing to a world it also exists on your server, because the lobby - unlike the arena - is not created temporarily by the plugin.
 
 ```
 [...]
@@ -14,7 +14,30 @@ world: "world"
 [...]
 ```
 
-# 2. Generate a Game Sign
+# 2. Using of a Starter Block (FAWE only)
+
+**Note:** If you use the normal "WorldEdit" instead of FastAsyncWorldEdit" ("FAWE") you can skip this part.
+
+Our MissileWars plugin uses WorldEdit / FAWE to place the missile schemes. FAWE works asynchronously. That's why the missiles don't get a block update with the schematic paste and therefore don't fly by themselves. As a solution for this, the missiles need a starter block that automatically receives a block update after the paste and then is removing from the missile by our plugin. Players will not see the starter block during the game, as it will all happen very quickly.
+
+## Check the Replacer-Block Material
+
+In the main configuration file `config.yml` located in `/MissileWars/` you see the `replace` option-part with the defined replacer-block material. Now, you can change the material, if you wish.
+
+```
+replace:
+  material: JUKEBOX
+  after_ticks: 2
+  radius: 15
+```
+
+## Re-Save the Missiles
+
+Now, you need to rework the existing missiles located in the `/MissileWars/missiles/` folder with placing of the replacer-block on start position of the missile. Usually this is in front of the foremost piston or observer. So load the schematics with FAWE, set the replacer-block in the right position and re-save it.
+
+![Screenshot 2022-05-08 215020](https://user-images.githubusercontent.com/4140635/167314237-aa2c2ee1-61f5-4cea-957f-89e85406daab.png)
+
+# 3. Generate a Game Sign
 
 Find any place on your server and place a sign on the wall. Any sign material can be used. The sign must not be standing.
 
