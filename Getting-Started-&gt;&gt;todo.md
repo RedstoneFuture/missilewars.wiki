@@ -23,3 +23,9 @@ The first line of the tag contains the keyword `[missilewars]`. The second line 
 ![167312163-d6d573e4-6658-450b-b276-757e1f45f1d0](https://user-images.githubusercontent.com/4140635/167312481-516bff4b-bf99-4538-b3e6-826a19bdf879.png)
 
 ![167312196-f91fad09-6afe-410a-9c43-ac42c38a7a84](https://user-images.githubusercontent.com/4140635/167312500-88c5c539-a56f-4755-a71b-29e0bfca7230.png)
+
+# 3. Game-Join
+
+Finished! Now you and your test partner can right-click on the sign to go to the lobby. In the lobby, you can wait util the waiting time is done or as an Admin you can use the `/mw start` command.
+
+You will be teleported to the arena and can play!
