@@ -28,4 +28,4 @@ The first line of the tag contains the keyword `[missilewars]`. The second line 
 
 Finished! Now you and your test partner can right-click on the sign to go to the lobby. In the lobby, you can wait util the waiting time is done or as an Admin you can use the `/mw start` command.
 
-You will be teleported to the arena and can play!
+You will be teleported to the arena and can play.
