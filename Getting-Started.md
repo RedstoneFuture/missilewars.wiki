@@ -33,7 +33,7 @@ replace:
 
 ## Re-Save the Missiles
 
-Now, you need to rework the existing missiles located in the `/MissileWars/missiles/` folder with placing of the replacer-block on start position of the missile. Usually this is in front of the foremost piston or observer. So load the schematics with FAWE, set the replacer-block in the right position and re-save it.
+Now, you need to rework the existing missiles located in the `/MissileWars/missiles/` folder with placing of the replacer-block on start position of the missile. Usually this is in front of the foremost piston or observer. So load the schematic ony by one with FAWE, set the replacer-block in the right position and re-save it.
 
 ![Screenshot 2022-05-08 215020](https://user-images.githubusercontent.com/4140635/167314237-aa2c2ee1-61f5-4cea-957f-89e85406daab.png)
 
