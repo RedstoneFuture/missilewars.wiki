@@ -26,7 +26,15 @@ The following MissileWars placeholders can be used in the `entries` part of the 
 |:---|:---|
 | name of the current arena | `%arena_name%` |
 | remaining time | `%time%` |
-| team name | `%team1%`, `%team1%` |
+| team name | `%team1%`, `%team2%` |
 | team color | `%team1_color%`, `%team2_color%` |
 | team member amount | `%team1_amount%`, `%team2_amount%` |
 | team member list | `%team1_members%`, `%team2_members%` |
+
+
+The team member list (`%team1_members%`) is displaying the current team member list. All list items are showing in the style defined in the `member_list_style` part of the config. Here, you can use the following placeholder based on the corresponding player:
+
+| Desc | Placeholder |
+|:---|:---|
+| name of the current player | `%playername%` |
+| team color of players team | `%team_color%` |
