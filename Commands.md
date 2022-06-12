@@ -2,7 +2,7 @@
 
 **Command:** `/mw`
 
-**Permission:** `mw.XX`
+**Permission:** -
 
 **Desc:** Shows help for missilewars.
 
