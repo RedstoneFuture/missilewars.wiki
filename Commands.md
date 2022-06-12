@@ -1,6 +1,10 @@
+**Main Command:** `/mw`
+
+**Alias:** `/missilewars`
+
 # Help
 
-**Command:** `/mw`
+**Command:** `/mw` (= Main Command without any arguments)
 
 **Permission:** -
 
