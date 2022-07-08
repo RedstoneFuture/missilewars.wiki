@@ -46,6 +46,8 @@
 
 **Command:** `/mw quit`
 
+**Alias:** `/mw leave`
+
 **Permission:** `mw.quit`
 
 **Desc:** Let's you quit the game.
