@@ -47,7 +47,13 @@ The first line of the tag contains the keyword `[missilewars]`. The second line 
 
 ![167312196-f91fad09-6afe-410a-9c43-ac42c38a7a84](https://user-images.githubusercontent.com/4140635/167312500-88c5c539-a56f-4755-a71b-29e0bfca7230.png)
 
-# 3. Game-Join
+# 3. Prevent "Moved too quickly" messages
+
+By default, SpigotMC spams a warning message "<Player> moved too quickly!" in the console during the game. To prevent this, it's recommended to increase in the `spigot.yml` the `moved-wrongly-threshold` value from `0.0625` (= default) to `1.0625` or similar.
+
+Info about SpigotMC configuration: https://www.spigotmc.org/wiki/spigot-configuration
+
+# 4. Game-Join
 
 Finished! Now you and your test partner can right-click on the sign to go to the lobby. In the lobby, you can wait util the waiting time is done or as an Admin you can use the `/mw start` command.
 
