@@ -39,7 +39,7 @@ Now, you need to rework the existing missiles located in the `/MissileWars/missi
 
 # 3. Generate a Game Sign
 
-Find any place on your server and place a sign on the wall. Any sign material can be used. The sign must not be standing.
+Find any place on your server and place a sign. Any sign material can be used. The sign must not be standing.
 
 The first line of the tag contains the keyword `[missilewars]`. The second line contains the name of the lobby: `lobby0`.
 
