@@ -7,3 +7,4 @@
 - [[Commands & Permissions | Commands]]
 #### Customization
 - [[Custom Scoreboard]]
+- [[Equipment Interval]]
