@@ -26,7 +26,9 @@ At the game start or after a death respawn the interval is defined with the `sta
 
 ## Normal Interval
 
-Otherwise, during the game, the interval is calculated according to the following formula: `<intervals_by_team_amount> × <interval_factor_by_game_time>`.
+Otherwise, during the game, the interval is calculated according to the following formula:
+
+`<intervals_by_team_amount> × <interval_factor_by_game_time>`
 
 ### Interval by team amount
 
