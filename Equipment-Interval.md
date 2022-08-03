@@ -18,11 +18,11 @@ equipment_interval:
 
 # Calculation
 
-The interval is calculated for each player individually.
+The interval is calculated for each player individually:
 
 ## Start Interval
 
-At the game start or after a death respawn the interval is defined with the `start` value in seconds (here 10 sec).
+At the game start or after a death respawn, the interval is defined with the `start` value in seconds (here 10 sec).
 
 ## Normal Interval
 
@@ -40,7 +40,7 @@ If nothing was found from the current team size to 1, the default value is used.
 
 ### Interval factor by game time
 
-And here, you define the interval factor (floating point number) based on the current game time. The interval factor for the current game time is searched in the Config. If nothing is found, the interval factor for the next higher game time is used.
+And here, you define the interval factor (floating point number) based on the current game time. The interval factor for the current game time is searched in the config. If nothing is found, the interval factor for the next higher game time is used.
 
 If nothing was found from the current playing time to the maximum playing time of the arena, the default value is used. The max game time is defined in the `game_duration` setting in the same configuration file. Note that the `game_duration` setting is defined in minutes.
 
