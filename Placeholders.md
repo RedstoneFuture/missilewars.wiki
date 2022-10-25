@@ -1,6 +1,6 @@
 # Overview
 
-If [PlaceholderAPI](https://www.spigotmc.org/resources/6245) is installed, MissileWars will provide custom placeholders to allow other PLugins to display information about the MissileWars Games.
+If [PlaceholderAPI](https://www.spigotmc.org/resources/6245) is installed, MissileWars will provide custom placeholders to allow other PLugins to display information about the MissileWars Games. It is always recommended to have the latest official version of PlaceholderAPI installed. There is no need to install a PlaceholderAPI expansions for the MissileWars Placeholders.
 
 # List of Placeholders
 
