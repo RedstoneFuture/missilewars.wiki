@@ -24,8 +24,8 @@ The following MissileWars placeholders can be used in the `sidebar.entries` part
 
 | Desc | Placeholder |
 |:---|:---|
-| displayname of the current lobby | `%lobby_name%` |
-| displayname of the current arena | `%arena_name%` |
+| display name of the current lobby | `%lobby_name%` |
+| display name of the current arena | `%arena_name%` |
 | remaining time | `%time%` |
 | team name | `%team1%`, `%team2%` |
 | team color | `%team1_color%`, `%team2_color%` |
