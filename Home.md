@@ -15,7 +15,7 @@ MissileWars supports **CraftBukkit, Spigot, and PaperMC servers** and works basi
 
 - **[`Spigot project page`](https://www.spigotmc.org/resources/62947)** (with infos and the plugin downloads)
 
-- **[`Project Discord`](https://discord.gg/WYz7Qck)** (for news and support)
+- **[`Project Discord`](https://discord.gg/cmdPMJ8)** (for news and support)
 
 # Dependencies
 
