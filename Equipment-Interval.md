@@ -50,7 +50,7 @@ Here, you define the interval (in seconds) based on the team amount. The interva
 
 If nothing was found from the current team size to 1, the default value is used.
 
-**Default value:** `"1": 20`
+**Default value** (when nothing is defined): `"1": 20`
 
 ### Interval factor by game time
 
@@ -58,4 +58,4 @@ And here, you define the interval factor (floating point number) based on the cu
 
 If nothing was found from the current playing time to the maximum playing time of the arena, the default value is used. The max game time is defined in the `game_duration` setting in the same configuration file. Note that the `game_duration` setting is defined in minutes.
 
-**Default value:** `"<current time>": 1`
+**Default value** (when nothing is defined): `"<current time>": 1.0`
