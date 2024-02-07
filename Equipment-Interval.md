@@ -4,7 +4,9 @@ Within the game, players receive new items (= game equipment) at regular interva
 
 ```
 equipment_interval:
-  start: 10
+  custom_start_interval: 10
+  reset_after_respawn: true
+  custom_respawn_interval: 10
   intervals_by_team_amount:
     "1": 15
     "2": 20
@@ -20,11 +22,23 @@ equipment_interval:
 
 The interval is calculated for each player individually:
 
-## Start Interval
+## Custom Start Interval
 
-At the game start or after a death respawn, the interval is defined with the `start` value in seconds (here 10 sec).
+At the game start, the interval is defined with the `custom_start_interval` value in seconds (here 10 sec).
 
-## Normal Interval
+Set `-1` to use the [Basic Interval](#basic-interval).
+
+## Reset After Respawn
+
+With the `reset_after_respawn` option, you can activate the interval reset with the death respawn. The interval is then set to the [Custom Respawn Interval](#custom-respawn-interval) or the [Basic Interval](#basic-interval), dependent on your other settings. Otherwise, the interval continues to count down from the same value as before death.
+
+## Custom Respawn Interval
+
+At the death respawn, the interval is defined with the `custom_respawn_interval` value in seconds (here 10 sec).
+
+Set `-1` to use the [Basic Interval](#basic-interval).
+
+## Basic Interval
 
 Otherwise, during the game, the interval is calculated according to the following formula:
 
