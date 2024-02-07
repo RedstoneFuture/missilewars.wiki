@@ -2,7 +2,7 @@
 
 Installing MissileWars is a very simple three-step process:
 
-1. Download the [latest release](/daniel-naegele/missilewars/releases) of the plugin on Github.
+1. Download the [latest release](https://github.com/RedstoneFuture/missilewars/releases/latest) of the plugin on GitHub.
 2. Place `MissileWars-X.X.X.jar` into your `plugins` folder.
 3. Restart your server to let generate the folders and files.
 4. Restart the server one more. Now the generated files are usable completely.
