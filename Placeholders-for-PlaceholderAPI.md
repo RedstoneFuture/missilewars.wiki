@@ -6,6 +6,7 @@ If [PlaceholderAPI](https://www.spigotmc.org/resources/6245) is installed, Missi
 
 | Desc | Placeholder |
 |:---|:---|
+| the game-state of the game in the specified lobby | `%missilewars_lobby_gamestate_<lobby name or 'this'>%` |
 | the display name of the lobby | `%missilewars_lobby_displayname_<lobby name or 'this'>%` |
 | the display name of team 1 in the specified lobby | `%missilewars_lobby_team1_name_<lobby name or 'this'>%` |
 | the color of team 1 in the specified lobby | `%missilewars_lobby_team1_color_<lobby name or 'this'>%` |
