@@ -35,7 +35,7 @@ replace:
 
 Now, you need to rework the existing missiles located in the `/MissileWars/missiles/` folder with placing of the replacer-block on start-position of the missile. Usually this is in front of the foremost piston or observer. So load the schematic one by one with FAWE, set the replacer-block in the right position and save it again.
 
-![Screenshot 2022-05-08 215020](https://user-images.githubusercontent.com/4140635/167314237-aa2c2ee1-61f5-4cea-957f-89e85406daab.png)
+![Screenshot](https://user-images.githubusercontent.com/4140635/167314237-aa2c2ee1-61f5-4cea-957f-89e85406daab.png)
 
 # 3. Generate a Game Sign
 
@@ -43,9 +43,9 @@ Find any place on your server and place a sign. Any sign material can be used. T
 
 The first line of the tag contains the keyword `[missilewars]`. The second line contains the name of the lobby: `lobby0`.
 
-![167312163-d6d573e4-6658-450b-b276-757e1f45f1d0](https://user-images.githubusercontent.com/4140635/167312481-516bff4b-bf99-4538-b3e6-826a19bdf879.png)
+![Screenshot](https://user-images.githubusercontent.com/4140635/167312481-516bff4b-bf99-4538-b3e6-826a19bdf879.png)
 
-![167312196-f91fad09-6afe-410a-9c43-ac42c38a7a84](https://user-images.githubusercontent.com/4140635/167312500-88c5c539-a56f-4755-a71b-29e0bfca7230.png)
+![Screenshot](https://user-images.githubusercontent.com/4140635/167312500-88c5c539-a56f-4755-a71b-29e0bfca7230.png)
 
 (The positions of the generated MissileWars signs are saved in the `/MissileWars/data/signs.json` file.)
 
