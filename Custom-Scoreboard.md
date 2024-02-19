@@ -2,7 +2,7 @@
 
 You can change the default scoreboard by editing the scoreboard part in the `config.yml`.
 
-![grafik](https://user-images.githubusercontent.com/4140635/167310408-b12baa3f-4d6c-4df8-8352-a0b41706f212.png)
+![Screenshot](https://user-images.githubusercontent.com/4140635/167310408-b12baa3f-4d6c-4df8-8352-a0b41706f212.png)
 
 ```
 sidebar:
