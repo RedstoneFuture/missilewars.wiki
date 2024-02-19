@@ -8,5 +8,5 @@
 - [[Commands & Permissions | Commands]]
 #### Customization
 - [[Custom Scoreboard]]
-- [[Custom Tab-List]]
+- [[Custom Tab List]]
 - [[Equipment Interval]]
