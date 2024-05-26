@@ -66,6 +66,9 @@ menus:
             output: RUNNING
 ```
 
+- The View-Requirement allows you to configure a condition for when the item is displayed: If the condition is not fulfilled at runtime, the next item for the slot is checked. All items are checked **in descending order according to the Priority**.
+- The View-Requirement definition also supports [PlaceholderAPI](https://www.spigotmc.org/resources/6245) placeholders
+
 #### Requirement Types:
 
 | Requirement Type | Description |
