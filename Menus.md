@@ -6,7 +6,7 @@ To increase user-friendliness, MissileWars provides several menus for different 
 
 **Menu-Type:** Hotbar Menu
 
-![Screenshot_Hotbar](https://github.com/RedstoneFuture/missilewars/assets/4140635/2ad5d54c-6d65-4464-8a60-f131d3c13902)
+![Screenshot](https://github.com/RedstoneFuture/missilewars/assets/4140635/2ad5d54c-6d65-4464-8a60-f131d3c13902)
 
 The Game-Join Menu is automatically opened in the game phase "Lobby" after entering, and can be freely configured.
 
@@ -105,6 +105,8 @@ menus:
 
 **Menu-Type:** Inventory Menu
 
+![Screenshot](https://github.com/RedstoneFuture/missilewars/assets/4140635/79b9624c-905b-4e3d-89cf-4394b82b099a)
+
 ## Configuration
 
 ```
@@ -118,6 +120,8 @@ menus:
 # Map-Vote Menu
 
 **Menu-Type:** Inventory Menu
+
+![Screenshot](https://github.com/RedstoneFuture/missilewars/assets/4140635/9e00f8e9-f94c-4027-9d31-33309162717c)
 
 ## Configuration
 
