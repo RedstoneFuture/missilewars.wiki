@@ -4,7 +4,7 @@ To increase user-friendliness, MissileWars provides several menus for different 
 
 # Game-Join Menu
 
-**Menu-Type:** Hotbar menu
+**Menu-Type:** Hotbar Menu
 
 ![Screenshot_Hotbar](https://github.com/RedstoneFuture/missilewars/assets/4140635/2ad5d54c-6d65-4464-8a60-f131d3c13902)
 
