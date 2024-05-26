@@ -60,10 +60,12 @@ menus:
 ### Priority & View-Requirement
 
 ```
+          […]
           view_requirement:
             type: string equals
             input: '%missilewars_lobby_mapvote_state_this%'
             output: RUNNING
+          […]
 ```
 
 - The View-Requirement allows you to configure a condition for when the item is displayed: If the condition is not fulfilled at runtime, the next item for the slot is checked. All items are checked **in descending order according to the Priority**.
@@ -98,3 +100,40 @@ menus:
 | `[game-msg]` | send a broadcast-message to all players in player's game |
 | `[team-msg]` | send a broadcast-message to all players in player's team |
 | `[server-msg]` | send a broadcast-message to all players in the server |
+
+# Team-Selection Menu
+
+**Menu-Type:** Inventory Menu
+
+## Configuration
+
+```
+menus:
+  inventory_menu:
+    team_selection_menu:
+      title: '&eTeam Selection Menu'
+      team_item: '{player-team-name}'
+```
+
+# Map-Vote Menu
+
+**Menu-Type:** Inventory Menu
+
+## Configuration
+
+```
+menus:
+    map_vote_menu:
+      title: '&eMap Vote Menu'
+      map_item: '&e{arena-name}'
+      vote_result_bar: '&7{vote-percent}%'
+      navigation:
+        backwards_item:
+          active: '&eprevious page'
+          inactive: '&7previous page'
+        forwards_item:
+          active: '&enext page'
+          inactive: '&7next page'
+```
+
+
