@@ -1,8 +1,8 @@
-With the first installation all files are generated and with the second restart they are all fully loaded and usable.
+With the first installation, all files are generated and fully loaded.
 
 # 1. Lobby Check
 
-The arena files with the configuration and the template world located in `/MissileWars/arenas/`. These files are fine so far and do not need to be adjusted for now.
+The arena files with the configuration and the template world area located in `/MissileWars/arenas/`. These files are fine so far and do not need to be adjusted for now.
 
 The lobby configuration located in `/MissileWars/lobbies/`. In the default lobby (`lobby0.yml`) you only have to check if the `world` setting is pointing to a world it also exists on your server, at the beginning. Because the lobby - unlike the arena - is not created temporarily by the plugin. So, by default, you need a world "world" or you have to change the lobby-world setting here.
 
@@ -10,6 +10,7 @@ The lobby configuration located in `/MissileWars/lobbies/`. In the default lobby
 [...]
 name: "lobby0"
 display_name: "&eDefault game"
+auto_load: true
 world: "world"
 [...]
 ```
