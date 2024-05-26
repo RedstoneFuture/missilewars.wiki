@@ -11,7 +11,7 @@ MissileWars supports **CraftBukkit, Spigot, and PaperMC servers** and works basi
 ***
 
 
-# Important Links
+# Important Project-Links
 
 - **[`Spigot project page`](https://www.spigotmc.org/resources/62947)** (with infos and the plugin downloads)
 
@@ -19,7 +19,11 @@ MissileWars supports **CraftBukkit, Spigot, and PaperMC servers** and works basi
 
 # Dependencies
 
-- **[`WorldEdit`](https://dev.bukkit.org/projects/worldedit)** or **[`FastAsyncWorldEdit`](https://www.spigotmc.org/resources/13932)**
+## Hard Dependencies (required)
+
+- **[`WorldEdit`](https://dev.bukkit.org/projects/worldedit)** or **[`FastAsyncWorldEdit`](https://www.spigotmc.org/resources/13932)** (for the Schematic past of Missiles and Shields during the game)
+
+## Soft Dependencies (optional)
 
 - **[`Vault`](https://www.spigotmc.org/resources/34315)** (if ingame money payment is needed)
 
@@ -32,3 +36,7 @@ On the german Minecraft-Server **RedstoneWorld** a reconfigured version of this 
 # Donate
 
 [![Donation link](https://www.paypalobjects.com/en_US/DK/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate/?hosted_button_id=8T5QGTQJP7E52)
+
+The development of such a large plugin takes a lot of time. The plugin is currently available for purchase on **[`SpigotMC`](https://www.spigotmc.org/resources/62947)**. If you would like to support the work on the plugin financially, you are welcome to do so via PayPal as well. For development suggestions and requests in combination with donations or further questions about cooperations you can also contact me via [redstonefuture@redstoneworld.de](mailto:redstonefuture@redstoneworld.de).
+
+I am **not dependent on donations**, but I am very happy about any support! It also **helps me to recognize the priority of this plugin for you** and to drive the development forward. :)
