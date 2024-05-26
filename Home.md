@@ -10,6 +10,7 @@ MissileWars supports **CraftBukkit, Spigot, and PaperMC servers** and works basi
 
 ***
 
+![Screenshot 2024-05-26 162612](https://github.com/RedstoneFuture/missilewars/assets/4140635/a8b7e121-bae3-4ac7-85d1-d1299db3db05)
 
 # Important Project-Links
 
