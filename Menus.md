@@ -42,10 +42,14 @@ menus:
 | `left_click_actions` | List of Strings | the action definition for an item left-click (default: empty) |
 | `right_click_actions` | List of Strings | the action definition for an item right-click (default: empty) |
 
+### Display-Name & Lore
+
+- The display-name and lore definition supports [PlaceholderAPI](https://www.spigotmc.org/resources/6245) placeholders
+
 ### Material
 
-- The material definition supports the `{player-team-name}` placeholder to replace it with `LEATHER_HELMET` in the team color.
-- The material definition also supports [Player Heads](https://minecraft-heads.com) using `basehead-<base64 key>`.
+- The material definition supports the `{player-team-name}` placeholder to replace it with `LEATHER_HELMET` in the team color
+- The material definition also supports [Player Heads](https://minecraft-heads.com) using `basehead-<base64 key>`
 
 ### Slot
 
