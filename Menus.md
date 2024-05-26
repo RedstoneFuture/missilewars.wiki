@@ -21,7 +21,7 @@ menus:
       items:
         team_selection:
           display_name: '&eTeam Selection'
-          material: '{player-team-name}'
+          material: '{player-team-item}'
           slot: 2
           priority: 0
           lore:
@@ -50,7 +50,7 @@ menus:
 
 ### Material
 
-- The material definition supports the `{player-team-name}` placeholder to replace it with `LEATHER_HELMET` in the team color
+- The material definition supports the `{player-team-item}` placeholder to replace it with `LEATHER_HELMET` in the team color
 - The material definition also supports [Player Heads](https://minecraft-heads.com) using `basehead-<base64 key>`
 
 ### Slot
@@ -117,6 +117,10 @@ menus:
       team_item: '{player-team-name}'
 ```
 
+### Team-Item
+
+- The Team-Item definition supports the `{player-team-name}` placeholder to replace it with the display-name of the displayed team button
+
 # Map-Vote Menu
 
 **Menu-Type:** Inventory Menu
@@ -140,4 +144,10 @@ menus:
           inactive: '&7next page'
 ```
 
+### Map-Item
 
+- The Map-Item definition supports the `{arena-name}` placeholder to replace it with the display-name of the displayed arena button
+
+### Vote Result-Bar
+
+- The Vote Result-Bar definition supports the `{vote-percent}` placeholder to replace it with the percentage vote amount for the represented arena-vote
