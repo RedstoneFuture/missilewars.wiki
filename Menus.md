@@ -12,6 +12,8 @@ The Game-Join Menu is automatically opened in the game phase "Lobby" after enter
 
 ## Configuration
 
+The structure of the item configuration is inspired by the well-known plugin [DeluxeMenus](https://www.spigotmc.org/resources/11734).
+
 ```
 menus:
   hotbar_menu:
@@ -35,7 +37,7 @@ menus:
 |:---|:---|:---|
 | `display_name` | String | the display name of the item |
 | `material` | String | the [Bukkit Material](https://jd.papermc.io/paper/1.20.6/org/bukkit/Material.html#LEATHER_HELMET) name of the item |
-| `slot` | Integer | the target slot for the item |
+| `slot` | Integer (0 - 9) | the target slot for the item |
 | `priority` | Integer | the display-priority for the View-Requirement (default: 0) |
 | `view_requirement` | requirement | the View-Requirement (**optional**, default: NULL) |
 | `lore` | List of Strings | the item-description aka. "lore" (default: empty) |
@@ -53,7 +55,29 @@ menus:
 
 ### Slot
 
-![grafik](https://github.com/RedstoneFuture/missilewars/assets/4140635/53a2db3d-637a-4d7e-9a68-d50b0aa86a1a)
+![Hotbar-Slots](https://github.com/RedstoneFuture/missilewars/assets/4140635/53a2db3d-637a-4d7e-9a68-d50b0aa86a1a)
+
+### Priority & View-Requirement
+
+```
+          view_requirement:
+            type: string equals
+            input: '%missilewars_lobby_mapvote_state_this%'
+            output: RUNNING
+```
+
+#### Requirement Types:
+
+| Requirement Type | Description |
+|:---|:---|
+| `has permission` | Checks if the player **has** the specified `permission` |
+| `!has permission` | Checks if the player **has not** the specified `permission` |
+| `string equals` | Checks if `input` **matches** `output` (Case sensitive) |
+| `!string equals` | Checks if `input` **matches not** `output` (Case sensitive) |
+| `string equals ignorecase` | Checks if `input` **matches** `output` (Case insensitive) |
+| `!string equals ignorecase` | Checks if `input` **matches not** `output` (Case insensitive) |
+| `string contains` | Checks if `input` **contains** `output` (Case sensitive) |
+| `!string contains` | Checks if `input` **contains not** `output` (Case sensitive) |
 
 ### Click-Actions (Left / Right)
 
