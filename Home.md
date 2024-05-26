@@ -22,3 +22,13 @@ MissileWars supports **CraftBukkit, Spigot, and PaperMC servers** and works basi
 - **[`WorldEdit`](https://dev.bukkit.org/projects/worldedit)** or **[`FastAsyncWorldEdit`](https://www.spigotmc.org/resources/13932)**
 
 - **[`Vault`](https://www.spigotmc.org/resources/34315)** (if ingame money payment is needed)
+
+# Supporters / Project Partners
+
+[![Recommended and supported by RedstoneWorld](https://redstoneworld.de/bilder/kooperation/RedstoneWorld-Logo_small.png)](https://redstoneworld.de)
+
+On the german Minecraft-Server **RedstoneWorld** a reconfigured version of this plugin runs on the game server and is free to use for all players. A lot of feedback on the plugin comes in from here. This makes the plugin better and better and increases the fun of the game for the players.
+
+# Donate
+
+[![Donation link](https://www.paypalobjects.com/en_US/DK/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate/?hosted_button_id=8T5QGTQJP7E52)
