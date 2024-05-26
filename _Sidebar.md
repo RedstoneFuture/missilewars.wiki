@@ -10,4 +10,4 @@
 - [[Custom Scoreboard]]
 - [[Custom Tab List]]
 - [[Equipment Interval]]
-- [[Actionbar / Inventar Menus]]
+- [[Actionbar & Inventar Menus | Menus]]
