@@ -107,7 +107,16 @@ menus:
 
 ![Screenshot](https://github.com/RedstoneFuture/missilewars/assets/4140635/79b9624c-905b-4e3d-89cf-4394b82b099a)
 
+**Command:** `/mw teammenu`
+
+**Permission:**
+- `mw.teammenu` - Permission to open the menu
+- `mw.change.team.player` - Permission to see the two "player-team" items
+- `mw.change.team.spectator` - Permission to see the two "spectator-team" item
+
 ## Configuration
+
+This inventory menu is specialized for its application and is therefore basically predesigned. It can only be partially customized.
 
 ```
 menus:
@@ -127,7 +136,14 @@ menus:
 
 ![Screenshot](https://github.com/RedstoneFuture/missilewars/assets/4140635/9e00f8e9-f94c-4027-9d31-33309162717c)
 
+**Command:** `/mw mapmenu`
+
+**Permission:**
+- `mw.mapmenu` - Permission to open the menu
+
 ## Configuration
+
+This inventory menu is specialized for its application and is therefore basically predesigned. It can only be partially customized.
 
 ```
 menus:
