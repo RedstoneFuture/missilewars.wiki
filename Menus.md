@@ -8,7 +8,7 @@ To increase user-friendliness, MissileWars provides several menus for different 
 
 ![Screenshot](https://github.com/RedstoneFuture/missilewars/assets/4140635/2ad5d54c-6d65-4464-8a60-f131d3c13902)
 
-The Game-Join Menu is automatically opened in the game phase "Lobby" after entering, and can be freely configured.
+The Game-Join Menu is automatically opened in the game-phase "Lobby" after entering, and can be freely configured.
 
 ## Configuration
 
@@ -107,6 +107,8 @@ menus:
 
 ![Screenshot](https://github.com/RedstoneFuture/missilewars/assets/4140635/79b9624c-905b-4e3d-89cf-4394b82b099a)
 
+The Team-Selection Menu allows you to select the new team (via `/mw change <1|2|spec>` command execution). It can be opened with a command and opens automatically in the game-phase "Ingame" when a player enters the game in the spectator-team.
+
 **Command:** `/mw teammenu`
 
 **Permission:**
@@ -135,6 +137,8 @@ menus:
 **Menu-Type:** Inventory Menu
 
 ![Screenshot](https://github.com/RedstoneFuture/missilewars/assets/4140635/9e00f8e9-f94c-4027-9d31-33309162717c)
+
+The Map-Vote Menu is used for the map-vote and activated if several arenas are available for the lobby and the `map_choose_procedure` setting in the lobby-config is set to `MAPVOTING`. It can be opened in the game-phase "Lobby" with a command. The menu allows the corresponding map to be voted by clicking on it (via `/mw vote <arena>` command execution) and shows the percentage vote status.
 
 **Command:** `/mw mapmenu`
 
