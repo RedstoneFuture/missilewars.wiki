@@ -231,4 +231,16 @@ This command shows the currently installed plug-in version.
 
 **Permission:** `mw.setup`
 
-Set up the MissileWars basis location or the lobby / arena locations.
+With this command, you can customize the most important areas and positions of your MissileWars setup and teleport to them.
+
+> **Note:** Cubic areas are of course defined with two points ("Position 1" and "Position 2"). It doesn't matter where you set which position. (They are sorted afterwards in the config.)
+
+| Location / Area | Type | Description |
+|:--|:--|:--
+| **Main Fallback-Spawn** | Position | The player comes here after a game-quit, game-stop, if the player is not allowed to enter the game or rejoin the server within the "Lobby Area" / "Arena Area". It should be located outside every arena, ideally outside every lobby arena, to avoid errors caused by automatic teleports. (It's often best at the server spawn.) |
+| **Lobby Spawnpoint** | Position | When the player enters the lobby arena and has been accepted, they will be teleported here. This should always be within the lobby arena. |
+| **Lobby After-Game-Spawn** | Position | This is the position to which the players are teleported at the end of the game. This can also be within the lobby area. They are then automatically included in the restarted game. |
+| **Lobby Area** | Area | This is the area to enter the game. When the player steps into this area, the plugin checks the conditions for entry and teleports the player to the "Lobby Spawnpoint". |
+| **Arena Team1 & Team2 Spawn** | Position | This is the position to which the team member of team 1 or team 2 is teleported at the game-start / team-join or after respawn from a death. This should always be within the "Arena Area". |
+| **Arena Spectator Spawn** | Position | This is the position to which the team member of the spectator-team is teleported at the game-start / team-join. This is typically further up outside the "Arena Area" between the two team spawns. But it is not important. |
+| **Arena Area** | Area | This is the arena within which the players may be located during the game. |
