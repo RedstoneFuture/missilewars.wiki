@@ -140,6 +140,16 @@ This command lists the currently running games and shows important basic informa
 
 **Permission:** `mw.paste`
 
-This command can be used to manually paste a missile. The missiles that have been activated in the arena in the current game are available.
+This command can be used to manually paste a missile. The missiles that have been activated in the arena in the current game are available. The missiles are pasted in the direction of player-view and according to the Missiles settings (`down` and `dist` offset) in the arena configuration.
 
-> **Warn:** The command does not execute a normal Player-WorldEdit command and therefore cannot currently be undone with "//undo". The command should therefore be used with care. The missiles are pasted in the direction of player-view and according to the Missiles settings (`down` and `dist` offset) in the arena configuration.
+> **Warn:** The command does not execute a normal Player-WorldEdit command and therefore cannot currently be undone with "//undo". The command should therefore be used with care.
+
+## Force-Start
+
+**Syntax:** `/mw start [lobby]`
+
+**Aliases:** -
+
+**Permission:** `mw.start`
+
+This command sets the Lobby Wait-Time (based on the `lobby_time` setting from the lobby configuration) to "10" sec., so that the map vote (if active) is evaluated and the final countdown for the game-start begins. The command can of course only be used in the game-state "Lobby".
