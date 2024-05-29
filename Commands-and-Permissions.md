@@ -220,7 +220,7 @@ This command shows the currently installed plug-in version.
 
 # Game-Setup
 
-**Syntax:** `/mw setup <main|lobby|arena> ...`
+**Syntax:** `/mw setup <main|lobby|arena> …`
 
 **Aliases:** -
 
