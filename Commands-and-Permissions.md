@@ -18,7 +18,7 @@
 
 **Permission:** `mw.mapmenu`
 
-**Description:** XXX
+**Description:** This command can be used to open the Map-Vote Menu. This is an inventory menu that displays the available arenas there are can be voted for and allows executing the corresponding [Map-Vote](#map-vote) command through item interaction.
 
 > **Note:** The menu can be partially reconfigured. All details can be found [here](/RedstoneFuture/missilewars/wiki/Menus#map-vote-menu).
 
@@ -40,7 +40,7 @@
 
 **Permission:** `mw.teammenu`
 
-**Description:** XXX
+**Description:** This command can be used to open the Team-Selection Menu. This is an inventory menu that displays the available teams (Team 1, Team 2 and Spectator) and allows executing the corresponding [Team-Change](#team-change) command through item interaction.
 
 > **Note:** The menu can be partially reconfigured. All details can be found [here](/RedstoneFuture/missilewars/wiki/Menus#team-selection-menu).
 
@@ -52,7 +52,7 @@
 
 **Permission:** `mw.change.use`
 
-**Description:** XXX
+**Description:** This command can be used to change the team. This is possible in the game-phase "Lobby" and (if the arena setting `teamchange_ongoing_game` is enabled) in the game-phase "Ingame". The anti-spam interval (`antispam_intervall.team_change_command`) from the `config.yml` is used here so that the command cannot be used too quickly in succession. The player also requires the `mw.change.team.player` permission to enter one of the player-teams and `mw.change.team.spectator` to enter the spectator-team. In the game-phase "Ingame", with executing the command the plugin checks whether the requested team-change is fair (in the lobby, the game simply does not start in this case). The maximum values for the game and the teams are also validated.
 
 ## Game-Quit
 
