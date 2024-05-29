@@ -22,6 +22,8 @@ This command can be used to open the Map-Vote Menu. This is an inventory menu th
 
 > **Note:** The menu can be partially reconfigured. All details can be found [here](/RedstoneFuture/missilewars/wiki/Menus#map-vote-menu).
 
+![Screenshot](https://github.com/RedstoneFuture/missilewars/assets/4140635/9e00f8e9-f94c-4027-9d31-33309162717c)
+
 ## Map-Vote
 
 **Syntax:** `/mw vote <arena>`
@@ -46,6 +48,8 @@ This command can be used to vote for the desired arena-map in the game-phase "Lo
 This command can be used to open the Team-Selection Menu. This is an inventory menu that displays the available teams (Team 1, Team 2 and Spectator) and allows executing the corresponding [Team-Change](#team-change) command through item interaction.
 
 > **Note:** The menu can be partially reconfigured. All details can be found [here](/RedstoneFuture/missilewars/wiki/Menus#team-selection-menu).
+
+![Screenshot](https://github.com/RedstoneFuture/missilewars/assets/4140635/79b9624c-905b-4e3d-89cf-4394b82b099a)
 
 ## Team-Change
 
@@ -113,3 +117,15 @@ Shows player list.
 **Permission:** `mw.stats.list`
 
 Lists history of games.
+
+## Game-List
+
+**Syntax:** `/mw listgames`
+
+**Aliases:** -
+
+**Permission:** `mw.stats.list`
+
+This command lists the currently running games and shows important basic information about it.
+
+![Screenshot](https://github.com/RedstoneFuture/missilewars/assets/4140635/267bf7a2-4b86-4057-aa6f-5fe6d0faa543)
