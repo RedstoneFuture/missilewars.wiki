@@ -221,6 +221,11 @@ This command shows the currently installed plug-in version.
 # Game-Setup
 
 **Syntax:** `/mw setup <main|lobby|arena> …`
+- `/mw setup main fallbackspawn <set|teleport>`
+- `/mw setup lobby <spawnpoint|aftergamespawn> <set|teleport> <lobby>`
+- `/mw setup lobby area <pos1|pos2> <set|teleport> <lobby>`
+- `/mw setup arena <team1spawn|team2spawn|spectatorspawn> <set|teleport> <lobby>`
+- `/mw setup arena area <pos1|pos2> <set|teleport> <lobby>`
 
 **Aliases:** -
 
