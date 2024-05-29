@@ -114,7 +114,7 @@ The Team-Selection Menu allows you to select the new team (via `/mw change <1|2|
 **Permission:**
 - `mw.teammenu` - Permission to open the menu
 - `mw.change.team.player` - Permission to see the two "player-team" items
-- `mw.change.team.spectator` - Permission to see the two "spectator-team" item
+- `mw.change.team.spectator` - Permission to see the "spectator-team" item
 
 ## Configuration
 
