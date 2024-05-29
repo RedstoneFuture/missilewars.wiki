@@ -237,7 +237,7 @@ With this command, you can customize the most important areas and positions of y
 
 | Location / Area | Type | Description |
 |:--|:--|:--
-| **Main Fallback-Spawn** | Position | The player comes here after a game-quit, game-stop, if the player is not allowed to enter the game or rejoin the server within the "Lobby Area" / "Arena Area". It should be located outside every arena, ideally outside every lobby arena, to avoid errors caused by automatic teleports. (It's often best at the server spawn.) |
+| **Main Fallback-Spawn** | Position | The player comes here after a game-quit or a game-stop; after the player is not allowed to enter the game or after rejoining the server within the "Lobby Area" / "Arena Area". The position should be located outside every "Arena Area" and ideally outside every "Lobby Area", to avoid errors caused by automatic teleports. The server spawn may be a good location for that. |
 | **Lobby Spawnpoint** | Position | When the player enters the lobby arena and has been accepted, they will be teleported here. This should always be within the lobby arena. |
 | **Lobby After-Game-Spawn** | Position | This is the position to which the players are teleported at the end of the game. This can also be within the lobby area. They are then automatically included in the restarted game. |
 | **Lobby Area** | Area | This is the area to enter the game. When the player steps into this area, the plugin checks the conditions for entry and teleports the player to the "Lobby Spawnpoint". |
