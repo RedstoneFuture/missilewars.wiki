@@ -184,6 +184,8 @@ This command appends a server stop and restart (if possible) after the next game
 
 This command reloads all configuration files.
 
+> **Note:** Changes are only applied to games when they are restarted. This happens at the latest after the game-end. You can also force a game-restart with the [Force-Stop](#force-stop) or [Restart-All](#restart-all) command.
+
 ## Debug-Info
 
 **Syntax:** `/mw debug`
@@ -195,3 +197,33 @@ This command reloads all configuration files.
 This debug command prints parts of the configuration into the server-log file.
 
 > **Warn:** This command does not output all information. This command must be revised / replaced in the future. If you have a problem, depending on the case, you should provide all the necessary information to help us identify / reproduce the error.
+
+## Restart-All
+
+**Syntax:** `/mw restartall`
+
+**Aliases:** -
+
+**Permission:** `mw.restartall`
+
+This command restarts all active MissileWars games.
+
+## Show Plugin-Version
+
+**Syntax:** `/mw version`
+
+**Aliases:** -
+
+**Permission:** `mw.version`
+
+This command shows the currently installed plug-in version.
+
+# Game-Setup
+
+**Syntax:** `/mw setup <main|lobby|arena> ...`
+
+**Aliases:** -
+
+**Permission:** `mw.setup`
+
+Set up the MissileWars basis location or the lobby / arena locations.
