@@ -5,7 +5,7 @@
 - [[Getting Started]]
 - [[Placeholders for PlaceholderAPI]]
 #### Commands / Perms / Flags
-- [[Commands & Permissions | Commands]]
+- [[Commands & Permissions | Commands and Permissions]]
 #### Customization
 - [[Custom Scoreboard]]
 - [[Custom Tab List]]
