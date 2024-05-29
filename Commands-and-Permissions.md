@@ -63,3 +63,47 @@ This command can be used to change the team. This is possible in the game-phase 
 **Permission:** `mw.quit`
 
 You can use this command to leave a game if you are in one. It doesn't matter whether you are currently in a player team or watching in a spectator team. This command teleports you to the configured `fallback_spawn` position.
+
+# Statistics
+
+> **Warn:** The stats system is outdated and will be reworked in the future.
+
+## Show Stats
+
+**Syntax:** `/mw stats [from] [arena]`
+
+**Aliases:** -
+
+**Permission:** `mw.stats`
+
+Shows stats.
+
+## Shows Recommendations
+
+**Syntax:** `/mw stats recommendations [from] [arena]`
+
+**Aliases:** -
+
+**Permission:** `mw.stats.recommendations`
+
+Shows recommendations.
+
+## Shows Player-List
+
+**Syntax:** `/mw stats players [from] [arena]`
+
+**Aliases:** -
+
+**Permission:** `mw.stats.players`
+
+Shows player list.
+
+## List Game-History
+
+**Syntax:** `/mw stats list [from] [arena]`
+
+**Aliases:** -
+
+**Permission:** `mw.stats.list`
+
+Lists history of games.
