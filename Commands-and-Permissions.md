@@ -30,7 +30,7 @@ This command can be used to open the Map-Vote Menu. This is an inventory menu th
 
 **Permission:** `mw.vote`
 
-**Description:** XXX
+This command can be used to vote for the desired arena-map in the game-phase "Lobby", if more than one map is available for the game and the `map_choose_procedure` is set to `MAPVOTING` in the arena config. If the command is used multiple times in the same game, the previous vote is overwritten.
 
 ## Team-Selection Menu
 
