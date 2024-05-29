@@ -118,14 +118,28 @@ Shows player list.
 
 Lists history of games.
 
+# Staff Commands
+
 ## Game-List
 
 **Syntax:** `/mw listgames`
 
-**Aliases:** -
+**Aliases:** `list, games`
 
-**Permission:** `mw.stats.list`
+**Permission:** `mw.listgames`
 
 This command lists the currently running games and shows important basic information about it.
 
 ![Screenshot](https://github.com/RedstoneFuture/missilewars/assets/4140635/267bf7a2-4b86-4057-aa6f-5fe6d0faa543)
+
+## Game-List
+
+**Syntax:** `/mw paste <missile>`
+
+**Aliases:** -
+
+**Permission:** `mw.paste`
+
+This command can be used to manually paste a missile. The missiles that have been activated in the arena in the current game are available.
+
+> **Warn:** The command does not execute a normal Player-WorldEdit command and therefore cannot currently be undone with "//undo". The command should therefore be used with care.
