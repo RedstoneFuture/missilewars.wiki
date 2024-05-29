@@ -152,4 +152,24 @@ This command can be used to manually paste a missile. The missiles that have bee
 
 **Permission:** `mw.start`
 
-This command sets the Lobby Wait-Time (based on the `lobby_time` setting from the lobby configuration) to "10" sec., so that the map vote (if active) is evaluated and the final countdown for the game-start begins. The command can of course only be used in the game-state "Lobby".
+This command sets the Lobby Wait-Time (based on the `lobby_time` setting from the lobby configuration) to "0" sec., so that the map vote (if active) is evaluated and the final countdown for the game-start begins. The command can of course only be used in the game-state "Lobby".
+
+## Force-Stop
+
+**Syntax:** `/mw stop [lobby]`
+
+**Aliases:** -
+
+**Permission:** `mw.stop`
+
+This command ends the current game with a draw.
+
+## Append Restart
+
+**Syntax:** `/mw appendrestart [lobby]`
+
+**Aliases:** -
+
+**Permission:** `mw.appendrestart`
+
+This command appends a server stop and restart (if possible) after the next game ends. This command works independent of the `restart_after_fights` setting in the `config.yml`.
