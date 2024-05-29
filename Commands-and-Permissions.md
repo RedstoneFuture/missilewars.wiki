@@ -142,4 +142,4 @@ This command lists the currently running games and shows important basic informa
 
 This command can be used to manually paste a missile. The missiles that have been activated in the arena in the current game are available.
 
-> **Warn:** The command does not execute a normal Player-WorldEdit command and therefore cannot currently be undone with "//undo". The command should therefore be used with care.
+> **Warn:** The command does not execute a normal Player-WorldEdit command and therefore cannot currently be undone with "//undo". The command should therefore be used with care. The missiles are pasted in the direction of player-view and according to the Missiles settings (`down` and `dist` offset) in the arena configuration.
