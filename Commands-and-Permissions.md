@@ -20,6 +20,8 @@
 
 **Description:** XXX
 
+> **Note:** The menu can be partially reconfigured. All details can be found [here](/RedstoneFuture/missilewars/wiki/Menus#map-vote-menu).
+
 ## Map-Vote
 
 **Syntax:** `/mw vote <arena>`
@@ -30,7 +32,7 @@
 
 **Description:** XXX
 
-## Team-Change Menu
+## Team-Selection Menu
 
 **Syntax:** `/mw teammenu`
 
@@ -39,6 +41,8 @@
 **Permission:** `mw.teammenu`
 
 **Description:** XXX
+
+> **Note:** The menu can be partially reconfigured. All details can be found [here](/RedstoneFuture/missilewars/wiki/Menus#team-selection-menu).
 
 ## Team-Change
 
