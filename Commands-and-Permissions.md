@@ -132,7 +132,17 @@ This command lists the currently running games and shows important basic informa
 
 ![Screenshot](https://github.com/RedstoneFuture/missilewars/assets/4140635/267bf7a2-4b86-4057-aa6f-5fe6d0faa543)
 
-## Game-List
+## Team-Move
+
+**Syntax:** `/mw move <player> <1|2|spec>`
+
+**Aliases:** -
+
+**Permission:** `mw.move`
+
+This command can be used to move a specific player to another team. This is possible in the game-phase "Lobby" and "Ingame". Unlike the normal [Team-Change](#team-change) command, some conditions are not checked here, as it is a staff command and should only be used if necessary. The command can only be executed for players who are online and in the corresponding MissileWars game. In addition, the target player must not be alone in his team.
+
+## Missile Paste
 
 **Syntax:** `/mw paste <missile>`
 
