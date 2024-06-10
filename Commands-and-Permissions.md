@@ -243,6 +243,8 @@ This command shows the currently installed plug-in version.
 
 With this command, you can customize the most important areas and positions of your MissileWars setup and teleport to them.
 
+### Location Types
+
 > **Note:** Cubic areas are of course defined with two points ("Position 1" and "Position 2"). It doesn't matter where you set which position. (They are sorted afterwards in the config.)
 
 | Location / Area | Type | Description |
