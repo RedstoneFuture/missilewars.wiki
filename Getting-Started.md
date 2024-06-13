@@ -42,7 +42,7 @@ Now, you need to rework the existing missiles located in the `/MissileWars/missi
 
 Find any place on your server and place a sign. Any sign material can be used. The sign must not be standing.
 
-The first line of the tag contains the keyword `[missilewars]`. The second line contains the name of the lobby: `lobby0`.
+The first line of the tag contains the keyword `[missilewars]` (case-insensitive). The second line contains the name of the lobby: `lobby0` (case-sensitive).
 
 ![Screenshot](https://user-images.githubusercontent.com/4140635/167312481-516bff4b-bf99-4538-b3e6-826a19bdf879.png)
 
