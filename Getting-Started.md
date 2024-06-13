@@ -42,11 +42,13 @@ Now, you need to rework the existing missiles located in the `/MissileWars/missi
 
 Find any place on your server and place a sign. Any sign materials can be used (Material-Tag: `#all_signs`).
 
-The first line of the tag contains the keyword `[missilewars]` (case-insensitive). The second line contains the name of the lobby: `lobby0` (case-sensitive).
+The first line of the tag contains the keyword `[missilewars]` or `[mw]` (case-insensitive). The second line contains the name of the lobby: `lobby0` (case-sensitive).
 
 ![Screenshot](https://user-images.githubusercontent.com/4140635/167312481-516bff4b-bf99-4538-b3e6-826a19bdf879.png)
 
 ![Screenshot](https://user-images.githubusercontent.com/4140635/167312500-88c5c539-a56f-4755-a71b-29e0bfca7230.png)
+
+> **Note:** "Hanging Signs" are small and therefore offer less space for the text. When using this signs, shorten the `sign` lines and the `game_state` messages in the `messages.yml` and the `name` in the arena configuration, that the generated texts are not sometimes cut off.
 
 (The positions of the generated MissileWars signs are saved in the `/MissileWars/data/signs.json` file.)
 
