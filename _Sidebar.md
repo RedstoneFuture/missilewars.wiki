@@ -1,7 +1,7 @@
 #### [[Home]]
 #### Installation
 - [[Installation Steps]]
-- [[Plugin-Updates]]
+- [[Plugin‐Updates]]
 #### Features / Tutorials
 - [[Getting Started]]
 - [[Placeholders for PlaceholderAPI]]
