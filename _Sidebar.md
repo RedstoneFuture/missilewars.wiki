@@ -1,8 +1,8 @@
 #### [[Home]]
 #### Installation
+- [[About the Game]]
 - [[Installation Steps]]
 - [[Plugin‐Updates]]
-- [[About the Game]]
 #### Features / Tutorials
 - [[Getting Started]]
 - [[Placeholders for PlaceholderAPI]]
