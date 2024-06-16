@@ -1,4 +1,4 @@
-With the first installation, all files are generated and fully loaded.
+With the first [installation](/RedstoneFuture/missilewars/wiki/Installation-Steps), all files are generated and fully loaded.
 
 # 1. Lobby Check
 
