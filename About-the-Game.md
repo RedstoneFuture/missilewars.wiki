@@ -2,6 +2,6 @@ In Minecraft MissileWars, players compete in a fast-paced, team-based game where
 
 The game takes place in a customized arena. Players can acquire different types of Missiles with different abilities, varying in terms of shape/size, flight speed and explosiveness (amount of TNT), vulnerability, which adds an extra strategic layer to the game.
 
-Teams must also defend their portal by using defensive measures such as shields to block incoming enemy Missiles. Communication and teamwork are crucial as players coordinate their attacks and defenses to outmaneuver the opposing team.
+Teams must also defend their portal by using defensive measures such as Shields to block incoming enemy Missiles. Communication and teamwork are crucial as players coordinate their attacks and defenses to outmaneuver the opposing team.
 
 The game ends when one team successfully destroys the enemy portal, resulting in victory for the attacking team.
