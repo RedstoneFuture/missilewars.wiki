@@ -144,7 +144,7 @@ This command can be used to move a specific player to another team. This is poss
 
 ## Missile Paste
 
-**Syntax:** `/mw paste <missile>`
+**Syntax:** `/mw paste <missile> [flags]`
 
 **Aliases:** -
 
@@ -153,6 +153,13 @@ This command can be used to move a specific player to another team. This is poss
 This command can be used to manually paste a missile. The missiles that have been activated in the arena in the current game are available. The missiles are pasted in the direction of player-view and according to the Missiles settings (`down` and `dist` offset) in the arena configuration.
 
 > **Warn:** The command does not execute a normal Player-WorldEdit command and therefore cannot currently be undone with "//undo". The command should therefore be used with care.
+
+| Flag-Argument | Value-Type | Description | Recommendation for WorldEdit | Recommendation for FAWE | Default value in the `config.yml` |
+|:--|:--|:--|:--|:--|:--
+| `tempblock` | Boolean | Is there a Updater-Block in the schematic that should be used and replaced? The block is only replaced if the option is activated. | `false` if not Updater-Block is inclused in the Schematic. If the Schematic already contains an Updater-Block, this option must set to `true` so that the block does not stop at the paste-position. | `true` (FAWE paste asynchronously. Without the Updater-Block, the Missile does not fly off. **The Schematics needs an Updater-Block at the right position.**) | `true` |
+| `tempblock_material` | Bukkit Material name | What is the bukkit material of this block in the schematic? | All solid block materials usable, if it's not a part of an normal Missile construction. | All solid block materials usable, if it's not a part of an normal Missile construction. | `NOTE_BLOCK` |
+| `tempblock_delay` | Integer | After how many ticks should the block be removed? | `4` - If the value is too small, the Updater-Block remain at the start position. If the value is too large, this can lead to double circuit updates or the Updater-Block already flies with the missile from the paste-position and never removed anymore. | `0` - Higher values are possible, but do not appear to be necessary in most cases, as FAWE works asynchronously. | `0` |
+| `tempblock_radius` | Integer | Each schematic has an Origin-Block from which everything is calculated. How large should the radius be around this Origin-Block to search for one or more Updater-Blocks? | Dependend on the Schematic. | Dependend on the Schematic. | `8` |
 
 ## Force-Start
 
