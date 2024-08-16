@@ -130,7 +130,7 @@ Lists history of games.
 
 This command lists the currently running games and shows important basic information about it.
 
-![Screenshot](https://github.com/RedstoneFuture/missilewars/assets/4140635/267bf7a2-4b86-4057-aa6f-5fe6d0faa543)
+![Screenshot](https://github.com/user-attachments/assets/1d914fd2-6c36-427b-a4b0-05892c7716fd)
 
 ## Team-Move
 
