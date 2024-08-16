@@ -4,4 +4,12 @@ Our MissileWars plugin uses WorldEdit or FastAsyncWorldEdit ("FAWE") on your ser
 
 ![Screenshot](https://user-images.githubusercontent.com/4140635/167314237-aa2c2ee1-61f5-4cea-957f-89e85406daab.png)
 
-# Changing Default Schematics
+# The Updater-Block in your Schematic
+
+If you would to change your Missile schematicsthe existlike deactivate the If you need to rework the existing missiles located in the `/MissileWars/missiles/` folder with placing of the replacer-block on start-position of the missile. Usually this is in front of the foremost piston or observer. So load the schematic one by one with FAWE, set the replacer-block in the right position and save it again.
+
+# Update-Block Settings
+
+[Here](/RedstoneFuture/missilewars/wiki/Getting-Started#2-checking-your-updater-block-setting) you find the compact snippets for the recommended configuration section based of your WorldEdit Solution.
+
+The values are described [here](/RedstoneFuture/missilewars/wiki/Commands-and-Permissions#flag-arguments--live-settings) exactly, as you can test the behavior live in your Arena Area with the Past-Command (e.g. `/mw paste <missile> [flags, e.g. '-tempblock:true']`).
