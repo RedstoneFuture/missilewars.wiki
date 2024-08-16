@@ -1,6 +1,6 @@
 # About the plugin
 
-MissileWars is a fast and fun minigame in which you'll have to destroy the portal of the opposing team. With special items you can place TNT-slime missiles, of which you'll also be able to ride of them. You'll get shields and fireballs and a bow to defend yourself.
+MissileWars is a fast and fun minigame in which you'll have to destroy the portal of the opposing team. With special items you can place TNT-slime Missiles, of which you'll also be able to ride of them. You'll get Shields and fireballs and a bow to defend yourself.
 
 MissileWars supports **CraftBukkit, Spigot, and PaperMC servers** and works basically from **Minecraft 1.13.x to 1.20.x**.
 
