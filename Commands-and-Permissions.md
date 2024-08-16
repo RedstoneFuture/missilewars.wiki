@@ -144,7 +144,7 @@ This command can be used to move a specific player to another team. This is poss
 
 ## Missile Paste
 
-**Syntax:** `/mw paste <missile> [flags]`
+**Syntax:** `/mw paste <missile> [flags, e.g. "-tempblock:true"]`
 
 **Aliases:** -
 
@@ -153,6 +153,8 @@ This command can be used to move a specific player to another team. This is poss
 This command can be used to manually paste a missile. The missiles that have been activated in the arena in the current game are available. The missiles are pasted in the direction of player-view and according to the Missiles settings (`down` and `dist` offset) in the arena configuration.
 
 > **Warn:** The command does not execute a normal Player-WorldEdit command and therefore cannot currently be undone with "//undo". The command should therefore be used with care.
+
+### Flag-Arguments
 
 | Flag-Argument | Value-Type | Description | Recommendation for WorldEdit | Recommendation for FAWE | Default value in the `config.yml` |
 |:--|:--|:--|:--|:--|:--
