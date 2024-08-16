@@ -17,7 +17,7 @@ world: "world"
 
 # 2. Checking your Updater-Block Setting
 
-In the main configuration file `config.yml` located in `/MissileWars/` you see the `temp_block` setting-section for the [[Updater‐Block]]. If you want to use the default schematic files of this plugin located in the `/missiles` folder, you should apply the following settings, as the Updater-Block is already included in the schematics files.
+In the main configuration file `config.yml` located in `/MissileWars/` you see the `temp_block` setting-section for the [[Updater‐Block]]. If you want to use the default schematic files of this plugin located in the `/MissileWars/missiles/` folder, you should apply the following settings, as the Updater-Block is already included in the schematics files.
 
 > **Tip:** If you use WorldEdit, you can also completely deactivate the temporary Updater-Block after adjusting the schematic files. You can find the instructions [here](/RedstoneFuture/missilewars/wiki/Updater%E2%80%90Block#the-updater-block-in-your-schematic).
 
