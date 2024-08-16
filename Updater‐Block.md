@@ -6,7 +6,11 @@ Our MissileWars plugin uses WorldEdit or FastAsyncWorldEdit ("FAWE") on your ser
 
 # The Updater-Block in your Schematic
 
-If you would to change your Missile schematicsthe existlike deactivate the If you need to rework the existing missiles located in the `/MissileWars/missiles/` folder with placing of the replacer-block on start-position of the missile. Usually this is in front of the foremost piston or observer. So load the schematic one by one with FAWE, set the replacer-block in the right position and save it again.
+If you use WorldEdit, you can also completely deactivate the temporary Updater-Block after adjusting the schematic files. And if you use FAWE you have to add it in your new Missile schematics.
+
+To do this, you can simply overwrite the existing schematic files in the `/MissileWars/missiles/` folder. Usually the Starter-Block is in front of the foremost piston or observer. So (re-)save the schematic one by one with your target Starter-Block and save it again.
+
+If you want to use a material other than `NOTE_BLOCK`, you must then change the [Update-Block Settings](#update-block-settings).
 
 # Update-Block Settings
 
