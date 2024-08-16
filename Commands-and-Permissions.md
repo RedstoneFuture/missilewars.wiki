@@ -152,6 +152,8 @@ This command can be used to move a specific player to another team. This is poss
 
 This command can be used to manually paste a Missile schematic. The command can only be executed in one of the [Arena Areas](#location-types) and only allows the Missile schematics that have been configured for this arena. The Missiles are pasted in the direction of player-view and with the corresponding `down` and `dist` offset-setting from the arena configuration located in `/MissileWars/arenas/`. The paste also displays information about the [[Updater‐Block]] in the chat.
 
+![Screenshot](https://github.com/user-attachments/assets/3937e1bd-64e4-4f21-aeb1-b3f4978c516d)
+
 > **Warn:** The command does not execute a normal Player-WorldEdit command and therefore cannot currently be undone with "//undo". The command should therefore be used with care.
 
 ### Flag-Arguments / Live-Settings
