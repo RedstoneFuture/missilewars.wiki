@@ -144,7 +144,7 @@ This command can be used to move a specific player to another team. This is poss
 
 ## Missile Paste
 
-**Syntax:** `/mw paste <missile> [flags, e.g. "-tempblock:true"]`
+**Syntax:** `/mw paste <missile> [flags, e.g. '-tempblock:true']`
 
 **Aliases:** -
 
