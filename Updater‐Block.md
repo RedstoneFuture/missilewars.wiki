@@ -10,7 +10,7 @@ If you use WorldEdit, you can also completely deactivate the temporary Updater-B
 
 To do this, you can simply overwrite the existing schematic files in the `/MissileWars/missiles/` folder. Usually the Starter-Block is in front of the foremost piston or observer. So (re-)save the schematic one by one with your target Starter-Block and save it again.
 
-If you want to use a material other than `NOTE_BLOCK`, you must then change the [Update-Block Settings](#update-block-settings).
+If you want to use a material other than `NOTE_BLOCK`, you must then change the Update-Block Settings as described below.
 
 # Update-Block Settings
 
