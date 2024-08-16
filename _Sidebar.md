@@ -9,6 +9,7 @@
 #### Commands / Perms / Flags
 - [[Commands & Permissions | Commands and Permissions]]
 #### Customization
+- [[Updater‐Block]]
 - [[Custom Scoreboard]]
 - [[Custom Tab List]]
 - [[Equipment Interval]]
