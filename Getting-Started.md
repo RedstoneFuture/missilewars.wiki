@@ -15,28 +15,29 @@ world: "world"
 […]
 ```
 
-# 2. Using of a Starter Block (FAWE only)
+# 2. Checking your Updater-Block Setting
 
-**Note:** If you use the normal "WorldEdit" instead of FastAsyncWorldEdit" ("FAWE") you can skip this part.
+In the main configuration file `config.yml` located in `/MissileWars/` you see the `temp_block` setting-section for the [[Updater‐Block]]. If you use WorldEdit, you can disable this feature. If you want to use the standard schematics, you should apply the following customization, as the Updater-Block is already included in the schematics files.
 
-Our MissileWars plugin uses WorldEdit / FAWE to place the missile schemes. FAWE works asynchronously. That's why the missiles don't get a block update with the schematic paste and therefore don't fly by themselves. As a solution for this, the missiles need a starter block that automatically receives a block update after the paste and then is removing from the missile by our plugin. Players will not see the starter block during the game, as it will all happen very quickly.
+## Recommended Config for WorldEdit
 
-## Check the Replacer-Block Material
-
-In the main configuration file `config.yml` located in `/MissileWars/` you see the `replace` option-part with the defined replacer-block material. Now, you can change the material, if you wish.
-
-```
-replace:
-  material: JUKEBOX
-  after_ticks: 2
-  radius: 15
+```yml
+temp_block:
+  enable: true
+  material: NOTE_BLOCK
+  remove_after_ticks: 4
+  radius: 8
 ```
 
-## Re-Save the Missiles
+## Recommended Config for FastAsyncWorldEdit
 
-Now, you need to rework the existing missiles located in the `/MissileWars/missiles/` folder with placing of the replacer-block on start-position of the missile. Usually this is in front of the foremost piston or observer. So load the schematic one by one with FAWE, set the replacer-block in the right position and save it again.
-
-![Screenshot](https://user-images.githubusercontent.com/4140635/167314237-aa2c2ee1-61f5-4cea-957f-89e85406daab.png)
+```yml
+temp_block:
+  enable: true
+  material: NOTE_BLOCK
+  remove_after_ticks: 0
+  radius: 8
+```
 
 # 3. Generate a Game Sign
 
