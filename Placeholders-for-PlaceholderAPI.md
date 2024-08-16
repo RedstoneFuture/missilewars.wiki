@@ -23,7 +23,7 @@ If the placeholder result is empty, the String `&7?` is shown.
 | the arena size (Y-achse) of the arena | `%missilewars_lobby_arenasize_Y_<lobby name or 'this'>%` |
 | the arena size (Z-achse) of the arena | `%missilewars_lobby_arenasize_Z_<lobby name or 'this'>%` |
 | the display name of the arena | `%missilewars_arena_displayname_<arena name or 'this'>%` |
-| the amount of missiles in this arena | `%missilewars_arena_missileamount_<arena name or 'this'>%` |
+| the amount of Missiles in this arena | `%missilewars_arena_missileamount_<arena name or 'this'>%` |
 | the planned or remaining duration of the game in this arena | `%missilewars_arena_gameduration_<arena name or 'this'>%` |
 | the display name of the lobby in which the player is | `%missilewars_player_lobby_displayname%` |
 | the display name of the team in which the player is | `%missilewars_player_team_name%` |
