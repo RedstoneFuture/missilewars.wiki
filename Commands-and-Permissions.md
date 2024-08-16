@@ -150,11 +150,11 @@ This command can be used to move a specific player to another team. This is poss
 
 **Permission:** `mw.paste`
 
-This command can be used to manually paste a Missile Schematic. The command can only be executed in one arena and only allows the Missile Schematics inclusive the corresponding `down` and `dist` offset-setting that have been configured in this arena. The Missiles are pasted in the direction of player-view. The paste provides information about the Updater-Block.
+This command can be used to manually paste a Missile Schematic. The command can only be executed in a "Arena Area" and only allows the Missile Schematics that have been configured for this arena. The Missiles are pasted in the direction of player-view and with the corresponding `down` and `dist` offset-setting from the arena config. The paste also displays information about the "Updater-Block" in the chat.
 
 > **Warn:** The command does not execute a normal Player-WorldEdit command and therefore cannot currently be undone with "//undo". The command should therefore be used with care.
 
-### Flag-Arguments
+### Flag-Arguments / Live-Settings
 
 | Flag-Argument | Value-Type | Description | Recommendation for WorldEdit | Recommendation for FAWE | Default value in the `config.yml` |
 |:--|:--|:--|:--|:--|:--
