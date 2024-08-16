@@ -150,7 +150,7 @@ This command can be used to move a specific player to another team. This is poss
 
 **Permission:** `mw.paste`
 
-This command can be used to manually paste a Missile Schematic. The command can only be executed in a "Arena Area" and only allows the Missile Schematics that have been configured for this arena. The Missiles are pasted in the direction of player-view and with the corresponding `down` and `dist` offset-setting from the arena config. The paste also displays information about the "Updater-Block" in the chat.
+This command can be used to manually paste a Missile schematic. The command can only be executed in a "Arena Area" and only allows the Missile schematics that have been configured for this arena. The Missiles are pasted in the direction of player-view and with the corresponding `down` and `dist` offset-setting from the arena config. The paste also displays information about the "Updater-Block" in the chat.
 
 > **Warn:** The command does not execute a normal Player-WorldEdit command and therefore cannot currently be undone with "//undo". The command should therefore be used with care.
 
@@ -158,10 +158,10 @@ This command can be used to manually paste a Missile Schematic. The command can 
 
 | Flag-Argument | Value-Type | Description | Recommendation for WorldEdit | Recommendation for FAWE | Default value in the `config.yml` |
 |:--|:--|:--|:--|:--|:--
-| `tempblock` | Boolean | Is there a Updater-Block in the schematic that should be used and replaced? The block is only replaced if the option is activated. | `false` if not Updater-Block is inclused in the Schematic. If the Schematic already contains an Updater-Block, this option must set to `true` so that the block does not remain at the paste-location. | `true` (FAWE paste asynchronously. Without the Updater-Block, the Missile does not fly off. **The Schematics needs an Updater-Block at the right position.**) | `true` |
+| `tempblock` | Boolean | Is there a Updater-Block in the schematic that should be used and replaced? The block is only replaced if the option is activated. | `false` if not Updater-Block is inclused in the schematic. If the schematic already contains an Updater-Block, this option must set to `true` so that the block does not remain at the paste-location. | `true` (FAWE paste asynchronously. Without the Updater-Block, the Missile does not fly off. **The schematics needs an Updater-Block at the right position.**) | `true` |
 | `tempblock_material` | Bukkit Material name | What is the bukkit material of this block in the schematic? | All solid block materials usable, if it's not a part of an normal Missile construction. | All solid block materials usable, if it's not a part of an normal Missile construction. | `NOTE_BLOCK` |
 | `tempblock_delay` | Integer | After how many ticks should the block be removed? | `4` - If the value is too small, the Updater-Block remain at the paste-location. If the value is too large, this can lead to double circuit updates or the Updater-Block already flies with the Missile and will no longer be removed. | `0` - Higher values are possible, but do not appear to be necessary in most cases, as FAWE works asynchronously. | `0` |
-| `tempblock_radius` | Integer | Each schematic has an Origin-Block from which everything is calculated. How large should the radius be around this Origin-Block to search for one or more Updater-Blocks? | Dependend on the Schematic. | Dependend on the Schematic. | `8` |
+| `tempblock_radius` | Integer | Each schematic has an Origin-Block from which everything is calculated. How large should the radius be around this Origin-Block to search for one or more Updater-Blocks? | Dependend on the schematic. | Dependend on the schematic. | `8` |
 
 ## Force-Start
 
