@@ -4,7 +4,7 @@ MissileWars is a fast and fun minigame in which you'll have to destroy the porta
 
 MissileWars is for **Minecraft servers running with [SpigotMC](https://hub.spigotmc.org/jenkins/job/BuildTools/) or [PaperMC](https://papermc.io/software/paper)**. (Other forks are currently not actively supported.)
 
-The plugin is currently being actively tested in the **Minecraft 1.21.1**, which is the recommended version. Earlier Minecraft versions may also work depending on your WorldEdit API compatibility. However, internal version conversions are currently not used.
+The plugin is currently being actively tested in the **Minecraft 1.21.1**, which is the recommended version. Earlier Minecraft versions may also work depending on your WorldEdit API compatibility. However, internal version conversions are currently not integrated.
 
 ![plugin logo](https://www.spigotmc.org/data/resource_icons/62/62947.jpg?1543942267)
 
