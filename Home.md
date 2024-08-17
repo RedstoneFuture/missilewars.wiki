@@ -2,7 +2,7 @@
 
 MissileWars is a fast and fun minigame in which you'll have to destroy the portal of the opposing team. With special items you can place TNT-slime Missiles, of which you'll also be able to ride of them. You'll get Shields and fireballs and a bow to defend yourself.
 
-MissileWars is for Minecraft-Servers working with **SpigotMC and PaperMC**. (Other forks are not active supported currently.)
+MissileWars is for **Minecraft servers running with [SpigotMC](https://hub.spigotmc.org/jenkins/job/BuildTools/) or [PaperMC](https://papermc.io/software/paper)**. (Other forks are currently not actively supported.)
 
 The plugin is currently being actively tested in the **Minecraft 1.21.1**, which is the recommended version. Earlier Minecraft versions may also work depending on your WorldEdit API compatibility. However, internal version conversions are currently not used.
 
