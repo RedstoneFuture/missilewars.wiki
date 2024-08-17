@@ -8,7 +8,7 @@ The plugin is currently being actively tested in the **Minecraft 1.21.1**, which
 
 ![plugin logo](https://www.spigotmc.org/data/resource_icons/62/62947.jpg?1543942267)
 
-**Contributors:** [Butzlabben](https://github.com/daniel-naegele) (initial, development until Feb 2024), [RedstoneFuture](https://github.com/RedstoneFuture)
+**Contributors:** [Butzlabben](https://github.com/daniel-naegele) (initial, development until Feburuary 2024), [RedstoneFuture](https://github.com/RedstoneFuture)
 
 ***
 
