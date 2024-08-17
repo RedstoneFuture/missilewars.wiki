@@ -12,6 +12,8 @@ If you use WorldEdit, you can also completely deactivate the temporary Updater-B
 
 To do this, you can simply overwrite the existing schematic files in the `/MissileWars/missiles/` folder. Usually the Starter-Block is in front of the foremost piston or observer. So (re-)save the schematic one by one with your target Starter-Block and save it again.
 
+> **Note:** In principle, the most Missile constructions only require one Updater-Block. The internal replacement process of MissileWars searches for all blocks of corresponding `tempblock_material` within the defined `tempblock_radius` - so more than one Updater-Blocks can be used, if it's necessarry for the Missile.
+
 If you want to use a material other than `NOTE_BLOCK`, you must then change the Update-Block Settings as described below.
 
 # Update-Block Settings
