@@ -1,4 +1,4 @@
-**This plugin is currently in the development phase!** As the plugin is quite extensive and aims to fully leverage the potential of a minigame, structural changes to the configuration files may occur with each new version. These changes are always documented in the changelog. We strongly recommend making a backup of your current configuration before each update and comparing it with the newly generated configuration. This ensures that the plugin runs smoothly on production servers.
+**This plugin is currently in the development phase!** As the plugin is quite extensive and aims to fully leverage the potential of a minigame, structural changes to the configuration files may occur with each new version. These changes are always documented in the changelog.
 
 Please note: We intentionally do not adhere to fixed behaviors just to avoid changes in the configuration. Our primary goal is to continuously improve and expand the plugin, which requires necessary adjustments to ensure optimal functionality and quality. Therefore, it is essential for users to carefully review the updates and adjust their installations accordingly.
 
