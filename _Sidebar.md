@@ -3,6 +3,7 @@
 - [[About the Game]]
 - [[Installation Steps]]
 - [[Plugin‐Updates]]
+- [[Development Philosophy]]
 #### Features / Tutorials
 - [[Getting Started]]
 - [[Placeholders for PlaceholderAPI]]
