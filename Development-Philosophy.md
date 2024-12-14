@@ -8,4 +8,4 @@ There are still some parts of the plugin that do not fully comply with common ps
 - High-quality Java code: I emphasize clean design patterns and best practices in software development.
 - Thorough documentation: The documentation is continuously updated in parallel with development to keep you informed at all times.
 
-This development philosophy takes time. Every change and new feature is carefully thought through and implemented to ensure the highest quality.
+Such development takes time. Every change and new function is carefully considered to ensure the highest quality.
