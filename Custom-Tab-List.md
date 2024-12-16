@@ -12,7 +12,7 @@ The MissileWars plugin does not transfer any information to the tab-list. But Mi
 - Support for: BungeeCord / Waterfall
 - Price: free
 
-![Screenshot](https://github.com/RedstoneFuture/missilewars/assets/4140635/86c903f2-000d-46ae-a791-6957bdd64e2d)
+![Screenshot](./pictures/Screenshot_Tab-List.png)
 
 **Configuration example for `/BungeeTabListPlus/tabLists/default.yml`:**
 

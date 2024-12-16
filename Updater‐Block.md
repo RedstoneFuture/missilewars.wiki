@@ -4,7 +4,7 @@ Our MissileWars plugin uses WorldEdit or FastAsyncWorldEdit ("FAWE") on your ser
 
 As a solution for this, the Missiles need a temporary "Updater-Block" (or "Starter-Block" / "Replacer-Block" / "Temp-Block") that automatically receives a block update after the paste and then is removing from the missile by our plugin. Players will not see the Updater-Block during the game, as it will all happen very quickly.
 
-![Screenshot](https://user-images.githubusercontent.com/4140635/167314237-aa2c2ee1-61f5-4cea-957f-89e85406daab.png)
+![Screenshot](./pictures/Screenshot_Updater-Block.png)
 
 # The Updater-Block in your Schematic
 

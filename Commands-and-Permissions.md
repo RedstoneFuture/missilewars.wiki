@@ -22,7 +22,7 @@ This command can be used to open the Map-Vote Menu. This is an inventory menu th
 
 > **Note:** The menu can be partially reconfigured. All details can be found [here](/RedstoneFuture/missilewars/wiki/Menus#map-vote-menu).
 
-![Screenshot](https://github.com/RedstoneFuture/missilewars/assets/4140635/9e00f8e9-f94c-4027-9d31-33309162717c)
+![Screenshot](./pictures/Screenshot_Menu-Mapvote.png)
 
 ## Map-Vote
 
@@ -49,7 +49,7 @@ This command can be used to open the Team-Selection Menu. This is an inventory m
 
 > **Note:** The menu can be partially reconfigured. All details can be found [here](/RedstoneFuture/missilewars/wiki/Menus#team-selection-menu).
 
-![Screenshot](https://github.com/RedstoneFuture/missilewars/assets/4140635/79b9624c-905b-4e3d-89cf-4394b82b099a)
+![Screenshot](./pictures/Screenshot_Menu-Teamselection.png)
 
 ## Team-Change
 
@@ -130,7 +130,7 @@ Lists history of games.
 
 This command lists the currently running games and shows important basic information about it.
 
-![Screenshot](https://github.com/user-attachments/assets/1d914fd2-6c36-427b-a4b0-05892c7716fd)
+![Screenshot](./pictures/Screenshot_Cmd-Game-List.png)
 
 ## Team-Move
 
@@ -152,7 +152,7 @@ This command can be used to move a specific player to another team. This is poss
 
 This command can be used to manually paste a Missile schematic. The command can only be executed in one of the [Arena Areas](#location-types) and only allows the Missile schematics that have been configured for this arena. The Missiles are pasted in the direction of player-view and with the corresponding `down` and `dist` offset-setting from the arena configuration located in `/MissileWars/arenas/`. The paste also displays information about the [[Updater‐Block]] in the chat.
 
-![Screenshot](https://github.com/user-attachments/assets/3937e1bd-64e4-4f21-aeb1-b3f4978c516d)
+![Screenshot](./pictures/Screenshot_Cmd-Paste.png)
 
 > **Warn:** The command does not execute a normal Player-WorldEdit command and therefore cannot currently be undone with "//undo". The command should therefore be used with care.
 
