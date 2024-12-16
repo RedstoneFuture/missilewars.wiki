@@ -55,7 +55,7 @@ menus:
 
 ### Slot
 
-![Hotbar-Slots](./pictures/Info_Actionbar-Slots.png)
+![Hotbar-Slots](./pictures/Info_Hotbar-Slots.png)
 
 ### Priority & View-Requirement
 
