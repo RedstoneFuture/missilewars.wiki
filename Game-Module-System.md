@@ -17,8 +17,10 @@ There are different files that belong to a game and there are files that can be 
 # Game Modules
 
 - There can be several **Games** on a single Minecraft Bukkit server.
-- Each Game contains a **Lobby** with a **Lobby Area** and other [settings](Commands-and-Permissions.md#location-types).
-- Each Game can contain one or more **Arenas** with an **Arena Area** and other settings. The `map_choose_procedure` setting is used to specify which method is used to select the arena for the following game start.
-- Each arena object contains a **Minecraft world template**. However, the template can be used multiple times by different arenas.
+- Each Game contains a **Lobby** with its **Lobby Area** and other settings.
+- Each Game contains one or more **Arenas**.
+- Each Arena contains an **Arena Area** and other settings. The `map_choose_procedure` setting is used to specify which method is used to select the arena for the following game start.
+- Each Arena contains a **Minecraft world template**.
+- The template can be used multiple times by different arenas / games.
 
 ![Structure of Modules](./pictures/Info_Game-Module-System.png)
