@@ -6,6 +6,7 @@
 - [[Development Philosophy]]
 #### Features / Tutorials
 - [[Getting Started]]
+- [[Game Module System]]
 - [[Placeholders for PlaceholderAPI]]
 #### Commands / Perms / Flags
 - [[Commands & Permissions | Commands and Permissions]]
