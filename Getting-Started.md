@@ -4,7 +4,7 @@ With the first [installation](/RedstoneFuture/missilewars/wiki/Installation-Step
 
 The arena files with the configuration and the template world area located in `/MissileWars/arenas/`. These files are fine so far and do not need to be adjusted for now.
 
-The lobby configuration located in `/MissileWars/games/`. In the default game config `game0.yml` you only have to check if the `lobby.world` setting is pointing to a world it also exists on your server, at the beginning. Because the lobby - unlike the arena - is not created temporarily by the plugin. So, by default, you need a world "world" or you have to change the lobby-world setting here.
+The lobby configuration located in `/MissileWars/games/`. In the default game config `game1.yml` you only have to check if the `lobby.world` setting is pointing to a world it also exists on your server, at the beginning. Because the lobby - unlike the arena - is not created temporarily by the plugin. So, by default, you need a world "world" or you have to change the lobby-world setting here.
 
 ```yml
 lobby:
@@ -41,7 +41,7 @@ temp_block:
 
 Find any place on your server and place a sign. Any sign materials can be used (Material-Tag: `#all_signs`).
 
-The first line of the tag contains the keyword `[missilewars]` or `[mw]` (case-insensitive). The second line contains the name of the game: `game0` (case-sensitive).
+The first line of the tag contains the keyword `[missilewars]` or `[mw]` (case-insensitive). The second line contains the name of the game: `game1` (case-sensitive).
 
 ![Screenshot](./pictures/Game-Sign.gif)
 
