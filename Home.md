@@ -4,7 +4,7 @@ MissileWars is a fast and fun minigame in which you'll have to destroy the porta
 
 MissileWars is for **Minecraft servers running with [SpigotMC](https://hub.spigotmc.org/jenkins/job/BuildTools/) or [PaperMC](https://papermc.io/software/paper)**. (Other forks are currently not actively supported.)
 
-The plugin is currently being actively tested in the **Minecraft 1.21.1**, which is the recommended version. Earlier Minecraft versions may also work depending on your WorldEdit API compatibility. However, internal version conversions are currently not integrated.
+> The plugin is currently being actively tested on **PaperMC 1.21.1** and **PaperMC 1.21.8**. Versions below **1.21.1** are not actively tested or supported due to time constraints. Internal version conversions are currently not integrated. If you encounter any compatibility issues, please feel free to contact us.
 
 ![plugin logo](https://www.spigotmc.org/data/resource_icons/62/62947.jpg?1543942267)
 
@@ -16,9 +16,7 @@ The plugin is currently being actively tested in the **Minecraft 1.21.1**, which
 
 # Important Project-Links
 
-- **[`Spigot project page`](https://www.spigotmc.org/resources/62947)** (with infos and the plugin downloads)
-
-- **[`Project Discord`](https://discord.gg/cmdPMJ8)** (for news and support)
+- **[`project Discord server`](https://discord.com/invite/JXwPe6NjRC)** (for release downloads, support, previews, announces, community-resources and more)
 
 # Dependencies
 
@@ -40,6 +38,6 @@ On the german Minecraft-Server **RedstoneWorld** a reconfigured version of this 
 
 [![Donation link](https://www.paypalobjects.com/en_US/DK/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate/?hosted_button_id=8T5QGTQJP7E52)
 
-The development of such a large plugin takes a lot of time. The plugin is currently available for purchase on **[`SpigotMC`](https://www.spigotmc.org/resources/62947)**. If you would like to support the work on the plugin financially, you are welcome to do so via PayPal as well. For development suggestions and requests in combination with donations or further questions about cooperations you can also contact me via [redstonefuture@redstoneworld.de](mailto:redstonefuture@redstoneworld.de).
+The development of such a large plugin takes a lot of time. The plugin is currently available [for free](Plugin‐Updates.md) and the [source-code](https://github.com/RedstoneFuture/missilewars) is available here on GitHub. If you would like to support the work on the plugin financially, you are welcome to do so via PayPal as well. For development suggestions and requests in combination with donations or further questions about cooperations you can also contact me via [redstonefuture@redstoneworld.de](mailto:redstonefuture@redstoneworld.de).
 
 I am **not dependent on donations**, but I am very happy about any support! It also **helps me to recognize the priority of this plugin for you** and to drive the development forward. :)

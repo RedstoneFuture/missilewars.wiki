@@ -1,2 +1,2 @@
-[![Spigot Downloads](https://img.shields.io/badge/dynamic/json.svg?url=https://api.spiget.org/v2/resources/62947&label=Spigot-Downloads&query=$.downloads&colorB=ee8a18&style=flat-square&maxAge=3600)](https://www.spigotmc.org/resources/62947/)
-[![Spigot Rating](https://img.shields.io/badge/dynamic/json.svg?url=https://api.spiget.org/v2/resources/62947&label=Rating&query=$.rating.average&colorB=00AB66&style=flat-square&maxAge=3600)](https://www.spigotmc.org/resources/62947/)
+![Static Badge](https://img.shields.io/badge/Plugin--Version-5.1.0-%2351ad1f?link=https%3A%2F%2Fgithub.com%2FRedstoneFuture%2Fmissilewars%2Fwiki%2FPlugin%25E2%2580%2590Updates)
+![Static Badge](https://img.shields.io/badge/Discord--Server-Click%20me!-%235865f2?link=https%3A%2F%2Fdiscord.com%2Finvite%2FJXwPe6NjRC)
