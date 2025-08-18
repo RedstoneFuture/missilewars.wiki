@@ -1,2 +1,2 @@
-![Static Badge](https://img.shields.io/badge/Plugin--Version-5.1.0-%2351ad1f?link=https%3A%2F%2Fgithub.com%2FRedstoneFuture%2Fmissilewars%2Fwiki%2FPlugin%25E2%2580%2590Updates)
-![Static Badge](https://img.shields.io/badge/Discord--Server-Click%20me!-%235865f2?link=https%3A%2F%2Fdiscord.com%2Finvite%2FJXwPe6NjRC)
+[![Static Badge](https://img.shields.io/badge/Plugin--Version-5.1.0-%2351ad1f)](/RedstoneFuture/missilewars/wiki/Plugin‐Updates)
+[![Static Badge](https://img.shields.io/badge/Discord--Server-Click%20me!-%235865f2)](https://discord.com/invite/JXwPe6NjRC)
