@@ -2,11 +2,11 @@
 
 MissileWars is a minigame system for Minecraft Bukkit based servers. It is competitive, round-based, and can be played alone or in a team. The setup is highly configurable and supports parallel game instances with different settings and their own lobby and arenas.
 
-With special items you can place TNT-slime Missiles, of which you'll also be able to ride of them. The goal is to destroy the portal of the enemy team and protect your own. You'll get Shields and fireballs and a bow to defend yourself.
+With special items you can place TNT-slime Missiles, of which you'll also be able to ride of them. The goal is to destroy the portal of the enemy team and protect your own. You can spawn Shield structures and get fireballs and a bow to defend yourself.
 
 MissileWars is for **Minecraft servers running with [SpigotMC](https://hub.spigotmc.org/jenkins/job/BuildTools/) or [PaperMC](https://papermc.io/software/paper)**. (Other forks are currently not actively supported.)
 
-> The plugin is currently being actively tested on **PaperMC 1.21.1** and **PaperMC 1.21.8**. Versions below **1.21.1** are not fully maintained due to time constraints. Internal version conversions are currently not integrated. If you encounter any compatibility issues, please feel free to contact us.
+> The plugin is currently being actively tested on **PaperMC 1.21.1** and **PaperMC 1.21.8** . Versions below **1.21.1** are not fully maintained due to time constraints. Internal version conversions are currently not integrated. If you encounter any compatibility issues, please feel free to contact us.
 
 ![plugin logo](https://www.spigotmc.org/data/resource_icons/62/62947.jpg?1543942267)
 
