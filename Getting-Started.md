@@ -49,9 +49,9 @@ The first line of the tag contains the keyword `[missilewars]` or `[mw]` (case-i
 
 (The positions of the generated MissileWars signs are saved in the `/MissileWars/data/signs.json` file.)
 
-# 4. Prevent "Moved too quickly" messages
+# 4. Prevent "Moved Wrongly" Messages
 
-By default, SpigotMC spams a warning message "<Player> moved too quickly!" in the console during the game. To prevent this, it's recommended to increase in the `spigot.yml` the `moved-wrongly-threshold` value from `0.0625` (= default) to `1.0625` or similar.
+By default, SpigotMC spams a warning message "%player% moved wrongly!" in the console during the game. To prevent this, it's recommended to increase in the `spigot.yml` the `moved-wrongly-threshold` value from `0.0625` (= default) to `1.0625` or similar.
 
 Info about SpigotMC configuration: https://www.spigotmc.org/wiki/spigot-configuration
 
