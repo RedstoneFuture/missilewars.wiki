@@ -34,7 +34,11 @@ The following MissileWars placeholders can be used in the `sidebar.entries` part
 
 ## Team Member List
 
-The `%team1_members%` and `%team2_members%` placeholder shown the current team member list. All list items are displayed in the style that is defined in the `sidebar.member_list_style` part of the config. Here, you can use the following placeholder based on the corresponding player:
+The `%team1_members%` and `%team2_members%` placeholder shown the current team member list.
+
+Since the scoreboard in Minecraft can only display a maximum of 15 lines, the team player list must be limited using the `sidebar.member_list_max` setting based on the total scoreboard design. If there are more team players in the game than `sidebar.member_list_max`, the display will automatically switch between multiple pages to show the remaining players.
+
+All list items are displayed in the style that is defined in the `sidebar.member_list_style` part of the config. Here, you can use the following placeholder based on the corresponding player:
 
 | Desc | Placeholder |
 |:---|:---|
