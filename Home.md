@@ -8,7 +8,7 @@ MissileWars is for **Minecraft servers running with [SpigotMC](https://hub.spigo
 
 > The plugin is currently being actively tested on **PaperMC 1.21.1** and **PaperMC 1.21.8** . Versions below **1.21.1** are not fully maintained due to time constraints. Internal version conversions are currently not integrated. If you encounter any compatibility issues, please feel free to contact us.
 
-![plugin logo](https://www.spigotmc.org/data/resource_icons/62/62947.jpg?1543942267)
+![plugin logo](pictures/Plugin-Logo.png)
 
 **Contributors:** [Butzlabben](https://github.com/daniel-naegele) (initial, development until February 2024), [RedstoneFuture](https://github.com/RedstoneFuture)
 
