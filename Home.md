@@ -14,7 +14,7 @@ MissileWars is for **Minecraft servers running with [SpigotMC](https://hub.spigo
 
 ***
 
-![Screenshot 2024-05-26](https://github.com/RedstoneFuture/missilewars/assets/4140635/41c88915-7663-4f04-847b-3be494d733b6)
+![plugin cover](pictures/Cover-2025.png)
 
 # Community & Support
 
