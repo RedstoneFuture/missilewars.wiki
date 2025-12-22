@@ -1,3 +1,5 @@
+![plugin cover](pictures/Cover-2025.png)
+
 # About the plugin
 
 MissileWars is a minigame system for Minecraft Bukkit based servers. It is competitive, round-based, and can be played alone or in a team. The setup is highly configurable and supports parallel game instances with different settings and their own lobby and arenas.
@@ -8,13 +10,9 @@ MissileWars is for **Minecraft servers running with [SpigotMC](https://hub.spigo
 
 > The plugin is currently being actively tested on **PaperMC 1.21.1** and **PaperMC 1.21.8** . Versions below **1.21.1** are not fully maintained due to time constraints. Internal version conversions are currently not integrated. If you encounter any compatibility issues, please feel free to contact us.
 
-![plugin logo](pictures/Plugin-Logo.png)
-
 **Contributors:** [Butzlabben](https://github.com/daniel-naegele) (initial, development until February 2024), [RedstoneFuture](https://github.com/RedstoneFuture)
 
 ***
-
-![plugin cover](pictures/Cover-2025.png)
 
 # Community & Support
 
