@@ -28,7 +28,7 @@ Feel free to join our [Discord server](https://discord.com/invite/JXwPe6NjRC) to
 
 ## Soft Dependencies (optional)
 
-- **[`Vault`](https://www.spigotmc.org/resources/34315)** (if ingame money payment is needed)
+Nothing.
 
 # Supporters / Project Partners
 
